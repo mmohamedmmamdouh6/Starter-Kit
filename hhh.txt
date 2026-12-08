@@ -1,0 +1,9 @@
+{
+  "build": "local-demo",
+  "mode": "healthy",
+  "requests": 20,
+  "errors": 0,
+  "error_percent": 0,
+  "p95_ms": 0.08
+}
+
